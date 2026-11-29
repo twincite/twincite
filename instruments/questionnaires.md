@@ -1,9 +1,9 @@
 # Questionnaires and response forms
 
-**Status:** DRAFT (2026-11-21). Sessions are run in Korean. English source items are listed here; the Korean wording used in the sessions will be added next to each item, with the translation source, before the pilot.
+**Status:** DRAFT (2026-11-21). Sessions are run in Korean. English source items are listed here; the Korean wording used in the sessions will be added next to each item, with the translation source, before the pilot. The Korean wording was drafted on 2026-11-29 as the authors' own translation and is being checked; it is added here once it is settled.
 
 ## A. Background (before the session)
-1. Participant type: staff / external
+1. Participant type: staff / external (recorded by the facilitator, not asked)
 2. Age band: 20–29 / 30–39 / 40–49 / 50+
 3. Current role (free text; published only as a broad category)
 4. Experience in building operation or building services: none / under 1 year / 1–5 years / over 5 years
@@ -16,7 +16,7 @@
 2. Confidence in that decision: 1 (not at all) – 7 (completely)
 3. Click the equipment or space you think is responsible (logged as object ID)
 
-## C. Trust in the system (after each condition; 7-point agreement)
+## C. Trust in the system (after each condition; 7-point, 1 = not at all, 7 = extremely)
 Items from Jian, Bisantz and Drury (2000), Int. J. Cognitive Ergonomics 4(1).
 1. The system is deceptive.
 2. The system behaves in an underhanded manner.
@@ -31,7 +31,7 @@ Items from Jian, Bisantz and Drury (2000), Int. J. Cognitive Ergonomics 4(1).
 11. I can trust the system.
 12. I am familiar with the system.
 
-Items 1–5 are reverse-scored. Item wording must be checked against the original paper before use.
+Items 1–5 are reverse-scored. The response format was corrected on 2026-11-29 to the scale's own anchors; an earlier draft of this file listed an agreement scale. Items and anchors were checked against a public listing of the scale; the original article is consulted again before submission.
 
 ## D. Workload (after each condition; NASA Raw-TLX, 0–100 in steps of 5)
 Mental demand, physical demand, temporal demand, performance, effort, frustration.
