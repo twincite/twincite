@@ -7,5 +7,6 @@ Verify with: `shasum -a 256 <file>`
 | Date (KST) | Document | Status | SHA-256 | Released as |
 |---|---|---|---|---|
 | 2026-11-21 | Preregistration of the comparative user study | draft, not frozen | `380443a43e69902ddefd316bca7e145e7ba62fca4615173eb1fd34216643e2aa` | not yet released |
+| 2026-12-05 | Preregistration of the comparative user study (revised draft) | draft, not frozen | `169d61162d1c686afb313e5eca77ee59b57c35261f503e644403ce43bbe3d34b` | not yet released |
 
 A new row is added whenever a sealed document changes. The frozen preregistration will also be registered with a third-party registry before the pilot sessions.
