@@ -10,5 +10,6 @@ Verify with: `shasum -a 256 <file>`
 | 2026-12-05 | Preregistration of the comparative user study (revised draft) | draft, not frozen | `169d61162d1c686afb313e5eca77ee59b57c35261f503e644403ce43bbe3d34b` | not yet released |
 | 2026-12-07 | Preregistration of the comparative user study (revised draft: evidence note, practice controls, two-minute notice and late decisions, two added measures) | draft, not frozen | `506ef55fac84f3f7afdc07d796feb6578255a0d9cc3279d9fcfab4e48310cc6c` | not yet released |
 | 2026-12-10 | Preregistration of the comparative user study (revised draft: repeated runs, pilot on 17 December, what may change after the pilot, item replacement, limits on interpretation, sessions cut short) | draft, not frozen | `15e959a579c312423f8b29a9257da3a92b092099c1bffa954f7b202e9278fdef` | not yet released |
+| 2026-12-11 | Preregistration of the comparative user study (revised draft: corrected build filled in, compensation amounts, end of data collection on 4 January) | draft, not frozen | `d041afab5e4edf45eba459eddcc569331ef09f2ad360ba72a5ecf747f848695b` | not yet released |
 
 A new row is added whenever a sealed document changes. When the preregistration is frozen (morning of 17 December, before the pilot sessions), its hash is added here and this repository is archived at Software Heritage, so that a third party holds the date of the commitment.
