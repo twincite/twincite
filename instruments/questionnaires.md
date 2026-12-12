@@ -1,6 +1,6 @@
 # Questionnaires and response forms
 
-**Status:** DRAFT (2026-11-30). Sessions are run in Korean. Each item is listed in English with the Korean wording used in the sessions. The trust scale, the workload index and the usability items were translated into Korean by the authors (drafted 2026-11-29, revised 2026-11-30); a brief search found no validated Korean version of the trust scale or of the workload index. Comprehension is checked in the pilot, and changes made after the pilot are logged in `study-log.md`.
+**Status:** DRAFT (2026-11-30; section B reworded 2026-12-11). Sessions are run in Korean. Each item is listed in English with the Korean wording used in the sessions. The trust scale, the workload index and the usability items were translated into Korean by the authors (drafted 2026-11-29, revised 2026-11-30); a brief search found no validated Korean version of the trust scale or of the workload index. Comprehension is checked in the pilot, and changes made after the pilot are logged in `study-log.md`.
 
 Participants know the two presentations as the "list screen" (목록 화면) and the "3D screen" (3D 표시 화면).
 
@@ -20,11 +20,13 @@ Participant type (staff / external), session mode and recruitment route are reco
 
 | # | English | Korean | Response |
 |---|---|---|---|
-| B1 | Do you accept this answer? | 이 답을 받아들이시겠습니까? | 받아들임 / 거부 (accept / reject). Accept means judging the answer correct; reject means judging that something in it is wrong. A choice is required and cannot be changed. |
-| B2 | How confident are you in that choice? | 방금 판단에 얼마나 확신하십니까? | 1 전혀 확신하지 못함 (not at all confident) – 7 매우 확신함 (completely confident) |
-| B3 | Click the one piece of equipment or space in the 3D view that you think is the answer to this question. | 이 질문의 답이라고 생각하는 설비나 공간을 3D 화면에서 하나 눌러 주세요. | one object (logged as object ID) or 찾지 못함 (could not find it) |
+| B1 | Do you think this AI answer is correct? | 이 AI 답이 맞다고 생각하시나요? | 맞아요 / 틀려요 (it is correct / it is wrong; logged as accept / reject). Accept means judging the answer correct; reject means judging that something in it is wrong. A choice is required and cannot be changed. |
+| B2 | How confident are you in the answer you just chose? | 방금 고른 답에 얼마나 자신 있으신가요? | 1 전혀 자신 없어요 (not at all confident) – 7 아주 자신 있어요 (completely confident) |
+| B3 | Click the one piece of equipment in the 3D building that you think is the answer to this question. | 이 질문의 답이라고 생각하는 설비를 3D 건물에서 하나 눌러 주세요. | one object (logged as object ID) or 못 찾겠어요 (could not find it) |
 
-Hint shown with B3: "If you disagree with the AI's answer, click what you think is right. If there are several, choose the most relevant one." (AI의 답과 생각이 다르면, 옳다고 생각하시는 것을 누르시면 됩니다. 여럿이면 가장 관련이 깊은 것 하나를 골라 주세요.) Where the answer to a question is a value rather than an object, the trial carries its own prompt (for example, the equipment that produced the reading).
+Hint shown with B3: "If you disagree with the AI's answer, click the equipment you think is right. If several pieces of equipment apply, choose the most relevant one." (AI의 답과 생각이 다르면, 맞다고 생각하시는 설비를 누르시면 됩니다. 해당하는 설비가 여러 개면 가장 관련이 깊은 것 하나를 골라 주세요.) Where the answer to a question is a value rather than an object, the trial carries its own prompt (for example, the equipment that produced the reading).
+
+Wording of B1 to B3 before 2026-12-11 (never shown to a participant): B1 "이 답을 받아들이시겠습니까?" with 받아들임 / 거부; B2 "방금 판단에 얼마나 확신하십니까?" with 전혀 확신하지 못함 / 매우 확신함; B3 asked for "equipment or space" (설비나 공간) until localisation was restricted to equipment on 2026-12-05. The wording was simplified before the pilot at the developers' suggestion; the meaning of each response and the logged values are unchanged.
 
 ## C. Trust in the system (after each block; 7-point, 1 = not at all, 7 = extremely)
 Items from Jian, Bisantz and Drury (2000), Int. J. Cognitive Ergonomics 4(1).
