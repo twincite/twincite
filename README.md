@@ -9,13 +9,13 @@ Study materials, data and analysis for two manuscripts on an operating building'
 
 This folder is written to be published on its own. It names no organisation, product, building or person, so that it can be shared with reviewers under anonymous review.
 
-**Status (2026-11-21):** skeleton. The preregistration is a draft, sealed until data collection ends; its hash is in `commitments.md`. No data has been collected.
+**Status (2026-12-17):** the preregistration was frozen on 2026-12-17, before the pilot sessions; it stays sealed until data collection ends, and its hash is in `commitments.md`. No data of the main study has been collected.
 
 ## Contents
 | Path | What it holds | When it is filled |
 |---|---|---|
 | `commitments.md` | SHA-256 hashes of sealed documents (preregistration, stimuli), with dates | From 2026-11-21 |
-| `preregistration/` | Hypotheses, design, measures, analysis plan, exclusion rules | Frozen before the pilot (planned 2026-12-17); released after data collection ends |
+| `preregistration/` | Hypotheses, design, measures, analysis plan, exclusion rules | Frozen on 2026-12-17, before the pilot; released after data collection ends |
 | `instruments/` | Questionnaires, trial response form, session script, blank consent form | Before the pilot |
 | `data/` | De-identified trial data, questionnaire data, session log, agent run logs, data dictionary | After data collection (2027-01) |
 | `analysis/` | Scripts that regenerate every table and figure from `data/` | After data collection |
